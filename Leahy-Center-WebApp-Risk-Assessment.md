@@ -23,6 +23,7 @@ Purple - Least difficult
 <br>
 ## WebApp Scanners/Tools
 ### [Zed Attack Proxy (ZAP)](https://www.zaproxy.org/)
+This one was recommended by Amy Kiegwin, who Zoltan suggested I ask about this.
 ### [Deepfence ThreatMapper](https://github.com/deepfence/ThreatMapper)
 ### [Burp Suite](https://portswigger.net/burp)
 This seems to be the more corporate option, but seems highly multipurpose and effective.
