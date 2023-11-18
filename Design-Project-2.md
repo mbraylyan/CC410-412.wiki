@@ -22,7 +22,11 @@ Kanban Board [here](https://github.com/users/mbraylyan/projects/1/views/1)
 
 ## Documentation
 
-* I tested Burp Suite out scanning DVWA, and generated 
+* I tested Burp Suite out scanning my DVWA installation, and generated 2 reports that can be found [here](https://github.com/mbraylyan/CC410/tree/main/Mock%20Reports). The reports need to be downloaded to be viewed properly. 
+* Comparatively, Burp Scanner is both easier to use, easier to parse for information, and seemingly more effective at noticing vulnerabilities. I would absolutely advise using Burp Scanner over ZAP. ZAP is effective, but not as effective as Burp Scanner.
+* Regarding a possible framework/standards, Burp can currently output reports set to the PCI DSS, which is the Payment Card Industry Data Security Standard, and the OWASP Top 10:2021, which is the most recent version of this. However, adding more natively compatible frameworks such as the OWASP ASVS and NIST are planned for the future. 
+* The OWASP Top 10:2021 is the only really valuable format to this project currently natively supported by Burp Scanner, and it unfortunately does not quite cover everything. This factor, combined with the current procedure for creating Nessus Vulnerability Scan reports, which just use the raw data obtained through scans without comparison to a framework or standard, makes it seem like the best way to convey this information to a client lies in this same methodology. Going forward, I think using the [ASVS Level 1 or 2 standards](https://owasp-aasvs.readthedocs.io/en/latest/index.html) is the most valuable comparable framework, however I'm not sure what the best way to integrate it is. 
+* 
 
 ### Outcomes
 
