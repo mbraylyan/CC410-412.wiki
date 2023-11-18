@@ -1,6 +1,6 @@
 ## Goals and Milestones
 
-For the second sprint, I wanted to do a few things. While ZAP is a good tool, I wanted to experiment with the other options for this project, namely Burp Suite. Additionally, I wanted to begin working on a framework/set of standards to use for this project. 
+For the second sprint, I wanted to do a few things. While ZAP is a good tool, I wanted to experiment with the other options for this project, namely Burp Suite. Additionally, I wanted to begin working on a framework/set of standards to use for this project, and to create a workflow diagram for the practical process when working with clients.
 
 Kanban Board [here](https://github.com/users/mbraylyan/projects/1/views/1)
 
