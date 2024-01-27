@@ -10,4 +10,4 @@ The goal of this sprint is to determine and ideally acquire the necessary hardwa
 * Prepare dummy target for proof-of-concept assessment
 * Work on report template and training information
 
-[**Kanban Board**]()
+[**Kanban Board**](https://github.com/users/mbraylyan/projects/3/views/1)
