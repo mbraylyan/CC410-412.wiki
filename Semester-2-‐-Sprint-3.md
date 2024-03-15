@@ -6,9 +6,10 @@ The goal of this sprint is to be in a position to begin working on the proof-of-
 
 * Acquire Burp Suite Credentials - DONE
 * Install Burp Suite on NUC - IN PROGRESS
-* Prepare OWASP JuiceShop Dummy Target - IN PROGRESS
-* Create Report Template - NOT STARTED
+* Prepare OWASP JuiceShop Dummy Target - DONE
+* Create Report Template - IN PROGRESS
 * Report in Progress - NOT STARTED
+* Create Learning Materials - NOT STARTED
 
 [**Kanban Board**](https://github.com/users/mbraylyan/projects/4)
 
