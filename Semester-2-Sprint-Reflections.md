@@ -23,3 +23,7 @@ This is the 2nd week of sprint 3, and despite being on break, I managed to get s
 ### Week 10
 
 Week 3 of Sprint 3! Not a whole lot to report, I've been making stable progress with the report template, and I'm nearly done. I'm basically waiting on some information from our Burp Suite Box, and I plan to grab the schedule from Will and Zoltan on Tuesday, during our team meeting. The other major thing of note is that I've got an idea for ASVS integration. Burp can output in XML, and I think I might be able to script XML into a good, readable output through a lens of ASVS, which is my main project for next week. Worst comes to worst, if I can't find an effective way to do it, I'll drop the ASVS idea, and just use Burp's grading system, which is effective, cut and dry. 
+
+### Week 11
+
+Week 1 of Sprint 4! This week had a particularly annoying project conundrum that I wasn't sure what to do with myself. Basically, I've been badly wanting to tie the results of Burp to another matrix, either CVSSv3 or the OWASP ASVS, but it's challenging and a lot of work for the remaining time. Adding another scoring system also makes the project much harder to replicate, which was one of the key goals when I started this project. I ended up deciding (after some consultation) to prioritize finishing the project and replicability. If I have time remaining after the rest of my sprint goals, I'll work on the CVSSv3 or OWASP ASVS tie in, not necessarily for the sake of the project, but because it'll help me feel more proud of myself and fulfilled with the work I did on this.
