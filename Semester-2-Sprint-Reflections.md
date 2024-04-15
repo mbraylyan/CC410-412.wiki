@@ -27,3 +27,7 @@ Week 3 of Sprint 3! Not a whole lot to report, I've been making stable progress 
 ### Week 11
 
 Week 1 of Sprint 4! This week had a particularly annoying project conundrum that I wasn't sure what to do with myself. Basically, I've been badly wanting to tie the results of Burp to another matrix, either CVSSv3 or the OWASP ASVS, but it's challenging and a lot of work for the remaining time. Adding another scoring system also makes the project much harder to replicate, which was one of the key goals when I started this project. I ended up deciding (after some consultation) to prioritize finishing the project and replicability. If I have time remaining after the rest of my sprint goals, I'll work on the CVSSv3 or OWASP ASVS tie in, not necessarily for the sake of the project, but because it'll help me feel more proud of myself and fulfilled with the work I did on this.
+
+### Week 12
+
+Week 2 of Sprint 4! Full honesty, I didn't get nearly as much done as I want. I had a bit of a conundrum that was settled which is listed above, and I'm fully ready to scan the client network. At this point, the only waiting is scheduling, which I intend to communicate to the client on Monday 4/15. Hopefully I'll find something interesting, and hopefully said scans get scheduled for early next week. Short update/reflection, but there's not much else to discuss!
