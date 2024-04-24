@@ -31,3 +31,7 @@ Week 1 of Sprint 4! This week had a particularly annoying project conundrum that
 ### Week 12
 
 Week 2 of Sprint 4! Full honesty, I didn't get nearly as much done as I want. I had a bit of a conundrum that was settled which is listed above, and I'm fully ready to scan the client network. At this point, the only waiting is scheduling, which I intend to communicate to the client on Monday 4/15. Hopefully I'll find something interesting, and hopefully said scans get scheduled for early next week. Short update/reflection, but there's not much else to discuss!
+
+### Week 13
+
+Week 3 of Sprint 4! Not too much to talk about. This week was mostly scheduling stuff and preparing the client scans. I also started doing prep work for the user guide, and I have it mostly planned out. As soon as the client scans are done, I'm going to put 100% effort into that, and it shouldn't take too long. Beyond that, I'll be preparing my presentation next week as well, and I don't think it'll take too long. I have a decent story to tell about the process of my capstone!
