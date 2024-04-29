@@ -3,6 +3,7 @@
 ### Introduction
 Greetings and salutations! This is the wiki for Max Braylyan's capstone project at Champlain college, completed in collaboration with the Leahy Center for Digital Forensics and Cybersecurity's Risk Assessment team. The following links document the process that I went through in mostly chronological order when research and completing the project.
 <br>
+
 The general objectives of this project were to create a process and the necessary materials to allow the Leahy Center's Risk Assessment Team to begin performing WebApp Vulnerability Scans, through the creation of templates, a usage guide and the acquisition of a scanner and the necessary hardware. Overall, the project was mostly successful, all of the previously listed resources were created or obtained, but a few goals set throughout were unfortunately not met. I would've liked to had tied the results of scans to a well-known standard (like CvSSv3 or OWASP ASVS), and it would've been great if I could have worked with one more client.
 
 
