@@ -7,9 +7,9 @@ The goal of this sprint is to complete the capstone. Ideally, the scans/report f
 * PROOF OF CONCEPT SCANS - DONE
 * PROOF OF CONCEPT REPORT - WORK IN PROGRESS
 * SCHEDULE SCANS WITH CLIENT - DONE
-* CLIENT SCANS - ONGOING
-* CLIENT REPORT & DELIVERY - NOT STARTED
-* LEARNING MATERIALS - NOT STARTED
+* CLIENT SCANS - DONE
+* CLIENT REPORT & DELIVERY - DONE
+* LEARNING MATERIALS - DONE
 * CVSSv3 TIE IN - STRETCH GOAL
 
 [**Kanban Board**](https://github.com/users/mbraylyan/projects/5)
