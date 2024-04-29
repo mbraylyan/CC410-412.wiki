@@ -15,9 +15,9 @@
 
 ## Outline
 ### Coloration Guide
-Red - Difficult
-Yellow - Somewhat difficult
-Purple - Least difficult
+Red - Difficult <br>
+Yellow - Somewhat difficult <br>
+Purple - Least difficult <br>
 ### WebApp Security Standards
 [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) is a good starting point for criteria and standards.
 <br>
